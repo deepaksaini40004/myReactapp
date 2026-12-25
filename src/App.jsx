@@ -5,6 +5,7 @@ const App = () => {
   return (
     <div>
       <Timer/>
+      <h1>hello baba</h1>
     </div>
   )
 }
